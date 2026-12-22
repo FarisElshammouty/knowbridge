@@ -51,6 +51,26 @@
     });
   }
 
+  /* ---------- YouTube videos: swap the thumbnail for a player on click ----------
+     YouTube refuses to embed on file:// pages, so there the link just opens YouTube. */
+  document.querySelectorAll("a[data-yt]").forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      if (location.protocol === "file:" || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      var box = document.createElement("div");
+      box.className = "yt-embed";
+      var frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + link.getAttribute("data-yt") + "?autoplay=1&rel=0&playsinline=1";
+      frame.title = link.getAttribute("data-title");
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      box.appendChild(frame);
+      link.replaceWith(box);
+      frame.focus();
+    });
+  });
+
   /* ---------- Hero "Watch the Story" button ---------- */
   document.querySelectorAll("[data-play-story]").forEach(function (btn) {
     btn.addEventListener("click", function (e) {
