@@ -8,12 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="canonical" href="https://fariselshammouty.github.io/knowbridge/stories.html" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#0c1a2c" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KnowBridge" />
+  <meta property="og:title" content="Stories — KnowBridge" />
+  <meta property="og:description" content="Articles and narratives from KnowBridge that connect research to everyday life." />
+  <meta property="og:url" content="https://fariselshammouty.github.io/knowbridge/stories.html" />
+  <meta property="og:image" content="https://fariselshammouty.github.io/knowbridge/assets/img/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-page="stories">
   <div id="kb-header"></div>
 
-  <main>
+  <main id="main">
     <section class="page-hero">
       <div class="page-hero-bg" style="background-image:url('assets/img/shot4.jpg')"></div>
       <div class="page-hero-overlay"></div>
@@ -22,11 +32,11 @@
         <h1 data-i18n="stories.pagetitle">Research, told as a story.</h1>
         <p class="lead" data-i18n="stories.lead">Short reads that connect what scholars discover to the lives we actually live.</p>
         <div class="pill-row">
-          <button class="pill active">All</button>
-          <button class="pill">Medicine</button>
-          <button class="pill">History</button>
-          <button class="pill">Technology</button>
-          <button class="pill">Society</button>
+          <button type="button" class="pill active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="pill" data-filter="medicine" aria-pressed="false">Medicine</button>
+          <button type="button" class="pill" data-filter="history" aria-pressed="false">History</button>
+          <button type="button" class="pill" data-filter="technology" aria-pressed="false">Technology</button>
+          <button type="button" class="pill" data-filter="society" aria-pressed="false">Society</button>
         </div>
       </div>
     </section>
@@ -34,72 +44,72 @@
     <section class="section section-cream">
       <div class="container">
         <!-- Featured -->
-        <a class="post-feature" href="story-walls.html">
+        <a class="post-feature" data-cat="society" href="story-walls.html">
           <img src="assets/img/hero.jpg" alt="A bridge built from books" />
           <div class="pf-body">
             <span class="tag">Featured</span>
             <h2>Why Knowledge Gets Stuck Behind Walls</h2>
             <p>Paywalls, jargon, and distance keep brilliant research out of reach. Here's how bridges — not gates — could change that, and why it matters for all of us.</p>
-            <p class="post-meta">By A. Morandi · 6 min read</p>
+            <p class="post-meta">By KnowBridge · 3 min read</p>
           </div>
         </a>
 
         <!-- Grid -->
         <div class="post-grid">
-          <a class="post-card" href="story-walls.html">
-            <div class="post-img"><img src="assets/img/shot2.jpg" alt="" /></div>
+          <article class="post-card is-soon" data-cat="history">
+            <div class="post-img"><img src="assets/img/shot2-sm.jpg" loading="lazy" alt="" /></div>
             <div class="post-body">
               <span class="tag">History</span>
               <h3>The Secret Lives of Archives</h3>
               <p>Who decides what survives the centuries — and what quietly disappears?</p>
-              <p class="post-meta">5 min read</p>
+              <p class="post-meta" data-i18n="soon">Coming soon</p>
             </div>
-          </a>
-          <a class="post-card" href="story-walls.html">
-            <div class="post-img"><img src="assets/img/shot4.jpg" alt="" /></div>
+          </article>
+          <article class="post-card is-soon" data-cat="medicine">
+            <div class="post-img"><img src="assets/img/shot4-sm.jpg" loading="lazy" alt="" /></div>
             <div class="post-body">
               <span class="tag">Medicine</span>
               <h3>A Remedy, 2,000 Years Old</h3>
               <p>What ancient physicians got surprisingly right — and what we're still learning.</p>
-              <p class="post-meta">4 min read</p>
+              <p class="post-meta" data-i18n="soon">Coming soon</p>
             </div>
-          </a>
-          <a class="post-card" href="story-walls.html">
-            <div class="post-img"><img src="assets/img/shot1.jpg" alt="" /></div>
+          </article>
+          <article class="post-card is-soon" data-cat="technology">
+            <div class="post-img"><img src="assets/img/shot1-sm.jpg" loading="lazy" alt="" /></div>
             <div class="post-body">
               <span class="tag">Technology</span>
               <h3>When Machines Read Everything</h3>
               <p>AI can summarise a library in seconds. Should it decide what's worth knowing?</p>
-              <p class="post-meta">7 min read</p>
+              <p class="post-meta" data-i18n="soon">Coming soon</p>
             </div>
-          </a>
-          <a class="post-card" href="story-walls.html">
-            <div class="post-img"><img src="assets/img/shot3.jpg" alt="" /></div>
+          </article>
+          <article class="post-card is-soon" data-cat="history">
+            <div class="post-img"><img src="assets/img/shot3-sm.jpg" loading="lazy" alt="" /></div>
             <div class="post-body">
               <span class="tag">History</span>
               <h3>How an Idea Becomes a Classic</h3>
               <p>The quiet, very human process behind every "timeless" text.</p>
-              <p class="post-meta">5 min read</p>
+              <p class="post-meta" data-i18n="soon">Coming soon</p>
             </div>
-          </a>
-          <a class="post-card" href="story-walls.html">
-            <div class="post-img"><img src="assets/img/shot6.jpg" alt="" /></div>
+          </article>
+          <article class="post-card is-soon" data-cat="society">
+            <div class="post-img"><img src="assets/img/shot6-sm.jpg" loading="lazy" alt="" /></div>
             <div class="post-body">
               <span class="tag">Society</span>
               <h3>Knowledge Has No Mother Tongue</h3>
               <p>Why translating research is an act of access — and of care.</p>
-              <p class="post-meta">6 min read</p>
+              <p class="post-meta" data-i18n="soon">Coming soon</p>
             </div>
-          </a>
-          <a class="post-card" href="story-walls.html">
-            <div class="post-img"><img src="assets/img/shot5.jpg" alt="" /></div>
+          </article>
+          <article class="post-card is-soon" data-cat="society">
+            <div class="post-img"><img src="assets/img/shot5-sm.jpg" loading="lazy" alt="" /></div>
             <div class="post-body">
               <span class="tag">Society</span>
               <h3>The Bridge and the City</h3>
               <p>What happens to a community when expertise finally reaches it?</p>
-              <p class="post-meta">4 min read</p>
+              <p class="post-meta" data-i18n="soon">Coming soon</p>
             </div>
-          </a>
+          </article>
         </div>
       </div>
     </section>
@@ -107,12 +117,9 @@
     <section class="section section-cream-2">
       <div class="container">
         <div class="cta-band">
-          <h2>Get new stories in your inbox</h2>
-          <p>One thoughtful email, twice a month. No noise.</p>
-          <form class="join-form subscribe-form" style="justify-content:center;">
-            <input type="email" placeholder="Your email address" aria-label="Your email address" required />
-            <button type="submit" class="btn btn-gold" data-i18n="btn.subscribe">Subscribe</button>
-          </form>
+          <h2>More stories are on the way</h2>
+          <p>In the meantime, subscribe to our YouTube channel to catch our new films.</p>
+          <a href="https://www.youtube.com/@knowbridgepublic?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-gold"><span data-i18n="btn.ytsub">Subscribe on YouTube</span> <span class="arrow">&rarr;</span></a>
         </div>
       </div>
     </section>

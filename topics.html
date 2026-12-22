@@ -8,12 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="canonical" href="https://fariselshammouty.github.io/knowbridge/topics.html" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#0c1a2c" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KnowBridge" />
+  <meta property="og:title" content="Topics &amp; Journeys — KnowBridge" />
+  <meta property="og:description" content="Explore KnowBridge knowledge journeys and topics — from ancient medicine to AI, canon formation to public humanities." />
+  <meta property="og:url" content="https://fariselshammouty.github.io/knowbridge/topics.html" />
+  <meta property="og:image" content="https://fariselshammouty.github.io/knowbridge/assets/img/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-page="topics">
   <div id="kb-header"></div>
 
-  <main>
+  <main id="main">
     <section class="page-hero">
       <div class="page-hero-bg" style="background-image:url('assets/img/shot2.jpg')"></div>
       <div class="page-hero-overlay"></div>
@@ -22,36 +32,36 @@
         <h1 data-i18n="topics.pagetitle">Topics &amp; Knowledge Journeys</h1>
         <p class="lead" data-i18n="topics.lead">Follow an idea across centuries, or dive into a single theme. Every journey is told in plain language, in video, audio, and writing.</p>
         <div class="pill-row">
-          <button class="pill active">All</button>
-          <button class="pill">History</button>
-          <button class="pill">Science</button>
-          <button class="pill">Medicine</button>
-          <button class="pill">Technology</button>
-          <button class="pill">Society</button>
+          <button type="button" class="pill active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="pill" data-filter="history" aria-pressed="false">History</button>
+          <button type="button" class="pill" data-filter="science" aria-pressed="false">Science</button>
+          <button type="button" class="pill" data-filter="medicine" aria-pressed="false">Medicine</button>
+          <button type="button" class="pill" data-filter="technology" aria-pressed="false">Technology</button>
+          <button type="button" class="pill" data-filter="society" aria-pressed="false">Society</button>
         </div>
       </div>
     </section>
 
     <!-- Journeys -->
-    <section class="journeys section section-cream">
+    <section class="journeys section section-cream" id="journeys">
       <div class="container">
         <h2 class="section-title">Featured Journeys</h2>
         <span class="title-rule"></span>
         <div class="journey-grid">
-          <article class="journey-card">
-            <img class="card-bg" src="assets/img/shot2.jpg" alt="" />
-            <div class="journey-body"><h3>Ancient Medicine</h3><p>From Greek medicine to modern healthcare.</p><a href="https://fariselshammouty.github.io/ancient-medical-knowbridge/" class="btn btn-ghost">Explore Journey <span class="arrow">&rarr;</span></a></div>
-            <ul class="timeline"><li>Greek</li><li>Arabic</li><li>Medieval</li><li>Modern</li></ul>
+          <article class="journey-card" data-cat="medicine history science">
+            <img class="card-bg" src="assets/img/shot2-sm.jpg" loading="lazy" alt="" />
+            <div class="journey-body"><h3 data-i18n="j1.title">Ancient Medicine</h3><p data-i18n="j1.desc">From Greek medicine to modern healthcare.</p><a href="https://fariselshammouty.github.io/ancient-medical-knowbridge/" class="btn btn-ghost"><span data-i18n="btn.explore">Explore Journey</span> <span class="arrow">&rarr;</span></a></div>
+            <ul class="timeline"><li data-i18n="j1.a">Greek</li><li data-i18n="j1.b">Arabic</li><li data-i18n="j1.c">Medieval</li><li data-i18n="j1.d">Modern</li></ul>
           </article>
-          <article class="journey-card">
-            <img class="card-bg" src="assets/img/hero.jpg" alt="" />
-            <div class="journey-body"><h3>The Journey of Knowledge</h3><p>From text to translation, canon to database — and beyond to AI.</p><a href="#" class="btn btn-ghost">Explore Journey <span class="arrow">&rarr;</span></a></div>
-            <ul class="timeline"><li>Text</li><li>Translation</li><li>Canon</li><li>Database</li><li>AI</li></ul>
+          <article class="journey-card" data-cat="history technology">
+            <img class="card-bg" src="assets/img/hero-sm.jpg" loading="lazy" alt="" />
+            <div class="journey-body"><h3 data-i18n="j2.title">The Journey of Knowledge</h3><p data-i18n="j2.desc">From text to translation, canon to database — and beyond to AI.</p><span class="soon-badge" data-i18n="soon">Coming soon</span></div>
+            <ul class="timeline"><li data-i18n="j2.a">Text</li><li data-i18n="j2.b">Translation</li><li data-i18n="j2.c">Canon</li><li data-i18n="j2.d">Database</li><li data-i18n="j2.e">AI</li></ul>
           </article>
-          <article class="journey-card">
-            <img class="card-bg" src="assets/img/shot4.jpg" alt="" />
-            <div class="journey-body"><h3>Truth and Society</h3><p>How knowledge moves from experts to the public and shapes the world.</p><a href="#" class="btn btn-ghost">Explore Journey <span class="arrow">&rarr;</span></a></div>
-            <ul class="timeline"><li>Knowledge</li><li>Communication</li><li>Understanding</li><li>Impact</li></ul>
+          <article class="journey-card" data-cat="society science">
+            <img class="card-bg" src="assets/img/shot4-sm.jpg" loading="lazy" alt="" />
+            <div class="journey-body"><h3 data-i18n="j3.title">Truth and Society</h3><p data-i18n="j3.desc">How knowledge moves from experts to the public and shapes the world.</p><span class="soon-badge" data-i18n="soon">Coming soon</span></div>
+            <ul class="timeline"><li data-i18n="j3.a">Knowledge</li><li data-i18n="j3.b">Communication</li><li data-i18n="j3.c">Understanding</li><li data-i18n="j3.d">Impact</li></ul>
           </article>
         </div>
       </div>
@@ -63,15 +73,15 @@
         <h2 class="section-title">All Topics</h2>
         <span class="title-rule"></span>
         <div class="topic-grid">
-          <a class="topic-card" href="https://fariselshammouty.github.io/ancient-medical-knowbridge/"><img class="card-bg" src="assets/img/shot2.jpg" alt="" /><span>Ancient Medicine</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/hero.jpg" alt="" /><span>Knowledge Journeys</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/shot6.jpg" alt="" /><span>Canon Formation</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/shot1.jpg" alt="" /><span>AI &amp; Knowledge</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/shot3.jpg" alt="" /><span>History of Ideas</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/shot4.jpg" alt="" /><span>Public Humanities</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/shot5.jpg" alt="" /><span>Open Science</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/shot2.jpg" alt="" /><span>Archives &amp; Memory</span></a>
-          <a class="topic-card" href="#"><img class="card-bg" src="assets/img/shot1.jpg" alt="" /><span>Cities &amp; Society</span></a>
+          <a class="topic-card" href="https://fariselshammouty.github.io/ancient-medical-knowbridge/" data-cat="medicine history"><img class="card-bg" src="assets/img/shot2-sm.jpg" loading="lazy" alt="" /><span data-i18n="j1.title">Ancient Medicine</span></a>
+          <a class="topic-card" href="topics.html#journeys" data-cat="history society"><img class="card-bg" src="assets/img/hero-sm.jpg" loading="lazy" alt="" /><span data-i18n="tp.journeys">Knowledge Journeys</span></a>
+          <div class="topic-card is-soon" data-cat="history"><img class="card-bg" src="assets/img/shot6-sm.jpg" loading="lazy" alt="" /><span data-i18n="tp.canon">Canon Formation</span><em class="soon-badge" data-i18n="soon">Coming soon</em></div>
+          <div class="topic-card is-soon" data-cat="technology"><img class="card-bg" src="assets/img/shot1-sm.jpg" loading="lazy" alt="" /><span data-i18n="tp.ai">AI &amp; Knowledge</span><em class="soon-badge" data-i18n="soon">Coming soon</em></div>
+          <div class="topic-card is-soon" data-cat="history science"><img class="card-bg" src="assets/img/shot3-sm.jpg" loading="lazy" alt="" /><span data-i18n="tp.ideas">History of Ideas</span><em class="soon-badge" data-i18n="soon">Coming soon</em></div>
+          <a class="topic-card" href="story-walls.html" data-cat="society"><img class="card-bg" src="assets/img/shot4-sm.jpg" loading="lazy" alt="" /><span data-i18n="tp.public">Public Humanities</span></a>
+          <a class="topic-card" href="story-walls.html" data-cat="science society"><img class="card-bg" src="assets/img/shot5-sm.jpg" loading="lazy" alt="" /><span>Open Science</span></a>
+          <div class="topic-card is-soon" data-cat="history"><img class="card-bg" src="assets/img/shot2-sm.jpg" loading="lazy" alt="" /><span>Archives &amp; Memory</span><em class="soon-badge" data-i18n="soon">Coming soon</em></div>
+          <div class="topic-card is-soon" data-cat="society"><img class="card-bg" src="assets/img/shot1-sm.jpg" loading="lazy" alt="" /><span>Cities &amp; Society</span><em class="soon-badge" data-i18n="soon">Coming soon</em></div>
         </div>
       </div>
     </section>
